@@ -71,4 +71,4 @@ let tableNumber = 1;
 
 console.log(`\n${typeof phoneNumber} \n${typeof tableNumber}\n`);
 
-console.log(`გოგა შენს ინსტრუქციას მივყევი და სხვა სახელები დავარქვი...`)
+console.log(`გოგა შენს ინსტრუქციას მივყევი და სხვა სახელები დავარქვი... მერე ვნახე სლაიდშოუ...`)
